@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>GameLux - Compra y Venta Productos Gaming</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <img src="img/logo.png" alt="GameLux logo" class="logo">
+      <div class="hero-text">
+        <h1>Compra o vende <span>productos gaming</span></h1>
+        <p class="lead">Plataforma para comprar y vender hardware y accesorios de segunda mano.</p>
+        <a class="btn primary" href="#registro">Comenzar ahora</a>
+      </div>
+      <img src="img/hero_pc.png" class="hero-image" alt="PC gaming">
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="features">
+      <div class="feature">Soporte rápido</div>
+      <div class="feature">Métodos seguros</div>
+      <div class="feature">Vende con confianza</div>
+    </section>
+
+    <section class="categories">
+      <h2>Todas las categorías</h2>
+      <div class="products">
+        <article class="card">
+          <img src="img/product1.png" alt="Producto 1">
+          <h3>GPU NVIDIA - Segunda mano</h3>
+          <p class="price">€ 354,00</p>
+          <a class="btn" href="#">Ver producto</a>
+        </article>
+        <article class="card">
+          <img src="img/product2.png" alt="Producto 2">
+          <h3>Consola - Edición limitada</h3>
+          <p class="price">€ 482,00</p>
+          <a class="btn" href="#">Ver producto</a>
+        </article>
+        <article class="card">
+          <img src="img/product3.png" alt="Producto 3">
+          <h3>Teclado mecánico</h3>
+          <p class="price">€ 72,00</p>
+          <a class="btn" href="#">Ver producto</a>
+        </article>
+        <article class="card">
+          <img src="img/product4.png" alt="Producto 4">
+          <h3>Ratón gaming</h3>
+          <p class="price">€ 110,00</p>
+          <a class="btn" href="#">Ver producto</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="seller" id="registro">
+      <div class="seller-left">
+        <h2>Conviértete en vendedor</h2>
+        <p>Crea una cuenta y selecciona un plan para poder publicar tus productos de segunda mano.</p>
+        <div class="plans">
+          <div class="plan">
+            <h3>Basic</h3>
+            <p class="plan-price">€5 / mes</p>
+            <ul>
+              <li>Publicar hasta 5 artículos</li>
+              <li>Soporte básico</li>
+            </ul>
+            <button class="btn">Seleccionar</button>
+          </div>
+          <div class="plan featured">
+            <h3>Estandar</h3>
+            <p class="plan-price">€9,99 / mes</p>
+            <ul>
+              <li>Publicar hasta 30 artículos</li>
+              <li>Soporte prioritario</li>
+            </ul>
+            <button class="btn">Seleccionar</button>
+          </div>
+          <div class="plan">
+            <h3>Premium</h3>
+            <p class="plan-price">€19,99 / mes</p>
+            <ul>
+              <li>Publicación ilimitada</li>
+              <li>Promoción destacada</li>
+            </ul>
+            <button class="btn">Seleccionar</button>
+          </div>
+        </div>
+      </div>
+      <div class="seller-right">
+        <img src="img/seller_banner.png" alt="Vendedor">
+        <form class="signup" action="#" method="post" onsubmit="alert('Registro simulado - no hay backend'); return false;">
+          <h3>Crear cuenta</h3>
+          <label>Nombre</label><input required type="text" name="name">
+          <label>Email</label><input required type="email" name="email">
+          <label>Contraseña</label><input required type="password" name="password">
+          <label>¿Vendes productos?</label>
+          <select name="seller">
+            <option value="no">No, soy comprador</option>
+            <option value="si">Sí, quiero vender</option>
+          </select>
+          <button class="btn primary" type="submit">Registrarse</button>
+        </form>
+        <p class="note">Los compradores no necesitan pagar para registrarse.</p>
+      </div>
+    </section>
+
+    <section class="subscription-cta">
+      <h2>Únete a nuestra comunidad</h2>
+      <p>Regístrate y comienza a comprar o vender artículos gaming de segunda mano.</p>
+      <a class="btn primary" href="#registro">Regístrate ahora</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; GameLux - Plataforma de segunda mano - Todos los derechos reservados</p>
+  </footer>
+
+</body>
+</html>
